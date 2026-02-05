@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Your Art Studio | Original Paintings for Sale</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: #fafafa;
+      color: #222;
+    }
+    header {
+      background: #111;
+      color: #fff;
+      padding: 1.5rem 3rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    header h1 {
+      font-weight: 400;
+      letter-spacing: 2px;
+    }
+    nav a {
+      color: #fff;
+      margin-left: 20px;
+      text-decoration: none;
+      font-size: 0.95rem;
+    }
+    .hero {
+      padding: 5rem 2rem;
+      text-align: center;
+      background: linear-gradient(to right, #f5f5f5, #eaeaea);
+    }
+    .hero h2 {
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+      font-weight: 300;
+    }
+    .hero p {
+      max-width: 600px;
+      margin: auto;
+      line-height: 1.6;
+      color: #555;
+    }
+    .gallery {
+      padding: 4rem 3rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+    }
+    .art-card {
+      background: #fff;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+      border-radius: 8px;
+      overflow: hidden;
+      transition: transform 0.3s;
+    }
+    .art-card:hover {
+      transform: translateY(-6px);
+    }
+    .art-card img {
+      width: 100%;
+      height: 260px;
+      object-fit: cover;
+    }
+    .art-info {
+      padding: 1rem 1.2rem;
+    }
+    .art-info h3 {
+      margin: 0;
+      font-weight: 400;
+    }
+    .price {
+      color: #888;
+      margin: 0.4rem 0 1rem;
+    }
+    button {
+      background: #111;
+      color: #fff;
+      border: none;
+      padding: 0.6rem 1.2rem;
+      border-radius: 20px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #333;
+    }
+    .about, .contact {
+      padding: 4rem 3rem;
+      max-width: 900px;
+      margin: auto;
+    }
+    footer {
+      background: #111;
+      color: #aaa;
+      text-align: center;
+      padding: 1.5rem;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Your Art Studio</h1>
+  <nav>
+    <a href="#gallery">Gallery</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>Original Paintings. Authentic Expression.</h2>
+  <p>Discover and purchase original hand-painted artworks directly from the artist. Each piece tells a story and is delivered with authenticity and care.</p>
+</section>
+
+<section id="gallery" class="gallery">
+  <div class="art-card">
+    <img src="https://via.placeholder.com/400x300" alt="Painting 1">
+    <div class="art-info">
+      <h3>Silent Horizon</h3>
+      <div class="price">₹12,000</div>
+      <button>Add to Cart</button>
+    </div>
+  </div>
+  <div class="art-card">
+    <img src="https://via.placeholder.com/400x300" alt="Painting 2">
+    <div class="art-info">
+      <h3>Golden Evening</h3>
+      <div class="price">₹18,500</div>
+      <button>Add to Cart</button>
+    </div>
+  </div>
+  <div class="art-card">
+    <img src="https://via.placeholder.com/400x300" alt="Painting 3">
+    <div class="art-info">
+      <h3>Abstract Thoughts</h3>
+      <div class="price">₹9,800</div>
+      <button>Add to Cart</button>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="about">
+  <h2>About the Artist</h2>
+  <p>I am a contemporary painter focused on emotion, texture, and storytelling through color. Every artwork is original, handcrafted, and created with museum-grade materials.</p>
+</section>
+
+<section id="contact" class="contact">
+  <h2>Contact & Commissions</h2>
+  <p>Email: yourname@email.com<br/>Instagram: @yourartstudio</p>
+</section>
+
+<footer>
+  © 2026 Your Art Studio. All rights reserved.
+</footer>
+
+</body>
+</html>index.html
